@@ -1,0 +1,388 @@
+:root {
+  --lux-pastel-pink: #fff0f3;
+  --lux-pastel-mint: #f0fff4;
+  --lux-pale-gold: #d4af37;
+  --lux-soft-gold: #fdfbf7;
+  --lux-deep-gold: #b8860b;
+  --lux-ink: #0f172a;
+}
+
+.lux-home {
+  background: linear-gradient(135deg, var(--lux-pastel-pink) 0%, #ffffff 50%, var(--lux-pastel-mint) 100%);
+  color: #1f2937;
+}
+
+.lux-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.lux-hero {
+  position: relative;
+  height: 85vh;
+  overflow: hidden;
+}
+
+.lux-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: scale(1.05);
+}
+
+.lux-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(253, 251, 247, 0.92) 0%, rgba(255, 255, 255, 0.6) 40%, rgba(255, 255, 255, 0) 70%);
+}
+
+.lux-hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.lux-hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.6rem, 6vw, 5.5rem);
+  line-height: 1.05;
+  color: var(--lux-ink);
+  margin: 12px 0 0;
+}
+
+.lux-hero-strap {
+  color: var(--lux-pale-gold);
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+
+.lux-hero-desc {
+  font-size: 1.05rem;
+  color: #475569;
+  max-width: 460px;
+  line-height: 1.7;
+}
+
+.lux-hero-actions {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.lux-btn-primary,
+.lux-btn-outline {
+  border-radius: 999px;
+  padding: 14px 34px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lux-btn-primary {
+  display: inline-block;
+  text-decoration: none;
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 20px 40px -30px rgba(15, 23, 42, 0.8);
+}
+
+.lux-btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.lux-btn-outline {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+}
+
+.lux-scroll-indicator {
+  position: absolute;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.6;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.lux-search-panel {
+  margin: -40px auto 0;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 24px;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -30px rgba(15, 23, 42, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+.lux-search-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lux-input,
+.lux-select {
+  flex: 1 1 180px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.lux-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.lux-chip-button {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lux-chip-button.primary {
+  background: var(--lux-pale-gold);
+  color: #fff;
+}
+
+.lux-chip-button.secondary {
+  background: #94a3b8;
+  color: #fff;
+}
+
+.lux-section {
+  padding: 90px 0;
+}
+
+.lux-section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.lux-section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  margin: 0;
+}
+
+.lux-section-subtitle {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.lux-scroll-row {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+.lux-card {
+  min-width: 260px;
+  background: #fff;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  box-shadow: 0 24px 40px -30px rgba(15, 23, 42, 0.35);
+  transition: transform 0.4s ease;
+}
+
+.lux-card:hover {
+  transform: translateY(-6px);
+}
+
+.lux-card-media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.lux-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.lux-card:hover img {
+  transform: scale(1.08);
+}
+
+.lux-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.lux-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.lux-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.05);
+  opacity: 0;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lux-card:hover .lux-card-overlay {
+  opacity: 1;
+}
+
+.lux-card-overlay button {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  color: #0f172a;
+  box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.lux-card-overlay button:hover {
+  transform: scale(1.1);
+}
+
+.lux-card-body {
+  padding: 22px;
+  text-align: center;
+}
+
+.lux-card-price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.lux-collection {
+  background: rgba(240, 255, 244, 0.7);
+  border-radius: 32px;
+  padding: 60px 40px;
+  display: grid;
+  gap: 40px;
+  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.lux-collection-image {
+  position: relative;
+}
+
+.lux-collection-image img {
+  width: 100%;
+  border-radius: 28px;
+  box-shadow: 0 30px 60px -35px rgba(15, 23, 42, 0.4);
+}
+
+.lux-new-row {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.lux-new-card {
+  min-width: 260px;
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.lux-new-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.lux-new-card:hover img {
+  transform: scale(1.08);
+}
+
+.lux-new-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0) 20%, rgba(15, 23, 42, 0.8) 100%);
+}
+
+.lux-new-content {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 24px;
+  color: #fff;
+}
+
+.lux-new-tag {
+  display: inline-block;
+  background: var(--lux-pale-gold);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .lux-hero {
+    height: 70vh;
+  }
+
+  .lux-hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lux-search-panel {
+    margin-top: 20px;
+  }
+}

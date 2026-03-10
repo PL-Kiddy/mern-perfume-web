@@ -1,0 +1,225 @@
+.lux-footer {
+  background: #fff;
+  border-top: 1px solid rgba(212, 175, 55, 0.12);
+  padding-top: 6rem;
+  padding-bottom: 3rem;
+  margin-top: auto;
+}
+
+.lux-footer-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .lux-footer-inner {
+    padding: 0 3rem;
+  }
+}
+
+.lux-footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  margin-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .lux-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .lux-footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4rem;
+  }
+}
+
+.lux-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lux-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lux-footer-icon {
+  font-size: 1.875rem;
+  color: #d4af37;
+}
+
+.lux-footer-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #0f172a;
+}
+
+.lux-footer-desc {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.lux-footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+.lux-footer-social-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.lux-footer-social-btn:hover {
+  background: #d4af37;
+  color: #fff;
+  border-color: #d4af37;
+}
+
+.lux-footer-social-btn .material-symbols-outlined {
+  font-size: 1.25rem;
+}
+
+.lux-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lux-footer-heading {
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #0f172a;
+  margin: 0;
+}
+
+.lux-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.lux-footer-links a {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 300;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.lux-footer-links a:hover {
+  color: #d4af37;
+}
+
+.lux-footer-news-desc {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 300;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.5;
+}
+
+.lux-footer-news {
+  position: relative;
+}
+
+.lux-footer-news-input {
+  width: 100%;
+  background: #f8fafc;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.75rem 0;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.lux-footer-news-input:focus {
+  border-bottom-color: #d4af37;
+}
+
+.lux-footer-news-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #d4af37;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lux-footer-news-btn:hover {
+  text-decoration: underline;
+}
+
+.lux-footer-bottom {
+  padding-top: 3rem;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .lux-footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.lux-footer-copy {
+  font-size: 10px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin: 0;
+}
+
+.lux-footer-legal {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.lux-footer-legal a {
+  font-size: 10px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.lux-footer-legal a:hover {
+  color: #d4af37;
+}

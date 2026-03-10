@@ -1,0 +1,234 @@
+/* ========== Auth pages chung (Register, ForgotPassword) ========== */
+.lux-auth-page {
+  min-height: 70vh;
+  background: linear-gradient(135deg, #fff0f3 0%, #ffffff 50%, #f0fff4 100%);
+  padding: 48px 24px 64px;
+}
+
+.lux-auth-card {
+  max-width: 440px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 24px;
+  padding: 40px 36px;
+  box-shadow: 0 25px 50px -30px rgba(15, 23, 42, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.lux-auth-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.lux-auth-subtitle {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.lux-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lux-auth-form .lux-input,
+.lux-auth-form .lux-select {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lux-auth-form .lux-input:focus,
+.lux-auth-form .lux-select:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+.lux-auth-form .lux-input::placeholder {
+  color: #94a3b8;
+}
+
+.lux-auth-row {
+  display: flex;
+  gap: 12px;
+}
+
+.lux-auth-row .lux-input,
+.lux-auth-row .lux-select {
+  flex: 1;
+}
+
+.lux-auth-btn {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-top: 8px;
+}
+
+.lux-auth-btn-primary {
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 20px 40px -30px rgba(15, 23, 42, 0.5);
+}
+
+.lux-auth-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 24px 48px -30px rgba(15, 23, 42, 0.6);
+}
+
+.lux-auth-btn-outline {
+  background: transparent;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+}
+
+.lux-auth-btn-outline:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.lux-auth-links {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.lux-auth-links a {
+  color: #d4af37;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+.lux-auth-links a:hover {
+  text-decoration: underline;
+}
+
+.lux-auth-links span {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin: 0 8px;
+}
+
+.lux-auth-message {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.lux-auth-message.success {
+  background: rgba(34, 197, 94, 0.1);
+  color: #15803d;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.lux-auth-message.error {
+  background: rgba(239, 68, 68, 0.08);
+  color: #b91c1c;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+/* Legacy class names for components that still use them (e.g. comment form) */
+.auth-container { padding: 0; max-width: none; margin: 0; background: transparent; border-radius: 0; box-shadow: none; }
+.auth-title { margin: 0; }
+.auth-form { display: flex; flex-direction: column; gap: 12px; }
+.auth-input { padding: 12px 14px; border-radius: 8px; border: 1px solid #e6e9ee; font-size: 0.95rem; }
+.auth-row { display: flex; gap: 12px; }
+.auth-select { padding: 12px 14px; border-radius: 8px; border: 1px solid #e6e9ee; }
+.auth-button { padding: 12px 14px; background: #0f172a; color: #fff; border: none; border-radius: 999px; font-weight: 700; cursor: pointer; }
+.message { margin-top: 12px; font-size: 0.95rem; }
+.message.error { color: #b91c1c; }
+.message.success { color: #15803d; }
+
+/* Perfume detail & comment form (unchanged layout) */
+.detail-button {
+  display: inline-block;
+  margin-top: auto;
+  text-align: center;
+  padding: 10px 20px;
+  background: #0f172a;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  transition: all 0.25s ease;
+}
+.detail-button:hover { background: #d4af37; color: #fff; transform: translateY(-1px); }
+
+.perfume-detail-container {
+  padding: 36px;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(17, 24, 39, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+.perfume-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.perfume-image { width: 100%; max-height: 520px; object-fit: cover; border-radius: 12px; display: block; }
+.perfume-title { font-size: 1.6rem; margin: 0 0 12px 0; font-family: 'Playfair Display', serif; }
+.perfume-meta { color: #475569; font-weight: 600; margin: 8px 0; }
+.perfume-price { color: #0f172a; font-size: 1.25rem; font-weight: 700; margin: 6px 0 12px 0; }
+.perfume-desc { color: #374151; line-height: 1.6; margin-bottom: 16px; }
+
+.comments { margin-top: 28px; }
+.comment-card {
+  padding: 14px 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+.comment-meta { font-size: 0.9rem; color: #6b7280; margin-bottom: 6px; }
+.comment-content { color: #111827; }
+
+.comment-form { margin-top: 18px; display: flex; flex-direction: column; gap: 12px; }
+.comment-form .lux-input,
+.comment-form textarea { padding: 12px 14px; border-radius: 12px; border: 1px solid #e2e8f0; font-size: 0.95rem; }
+.comment-form button { align-self: start; }
+
+.rating-stars { display: flex; gap: 6px; align-items: center; }
+.star { font-size: 1.5rem; color: #e5e7eb; cursor: pointer; transition: color 0.12s ease, transform 0.08s ease; }
+.star.filled { color: #d4af37; transform: translateY(-2px); }
+.star:hover { transform: translateY(-3px); }
+
+.rating-summary { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; }
+.avg-rating { font-size: 2rem; font-weight: 700; color: #111827; }
+.total-reviews { color: #6b7280; }
+.rating-breakdown { margin-top: 12px; display: grid; gap: 8px; }
+.breakdown-row { display: flex; align-items: center; gap: 12px; }
+.breakdown-label { width: 42px; font-weight: 600; color: #374151; }
+.breakdown-bar { flex: 1; height: 10px; background: #f1f5f9; border-radius: 6px; overflow: hidden; }
+.bar-fill { height: 100%; background: #d4af37; border-radius: 6px; transition: width 0.4s ease; }
+.breakdown-count { width: 48px; text-align: right; color: #475569; font-weight: 600; }
+
+@media (max-width: 880px) {
+  .perfume-grid { grid-template-columns: 1fr; }
+  .lux-auth-card { margin: 0 12px; padding: 28px 24px; }
+}
